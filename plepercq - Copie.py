@@ -29,3 +29,5 @@ for i in range(nbr_branches):
     cmds.scale(dna_width * 2, segment_scale, segment_scale, mycube)
 
 result = cmds.ls("MyCube")
+
+print("COUCOU")
